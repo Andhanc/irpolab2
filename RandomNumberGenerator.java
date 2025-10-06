@@ -12,8 +12,8 @@ public class RandomNumberGenerator {
         int sum = 0;
         for (int i = 0; i < 5; i++) {
             numbers[i] = random.nextInt(100) + 1;
-            // Формат вывода: "Число #N = значение"
-            System.out.println("Число #" + (i + 1) + " = " + numbers[i]);
+            // Разрешен конфликт: выбран комбинированный формат
+            System.out.println("Число #" + (i + 1) + " => " + numbers[i]);
             sum += numbers[i];
         }
         
