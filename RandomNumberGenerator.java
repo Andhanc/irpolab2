@@ -35,5 +35,12 @@ public class RandomNumberGenerator {
         for (int i = 0; i < numbers.length; i++) {
             System.out.println((i + 1) + ": " + numbers[i]);
         }
+        
+        // Добавлено вычисление суммы квадратов
+        int sumSquares = 0;
+        for (int num : numbers) {
+            sumSquares += num * num;
+        }
+        System.out.println("\nСумма квадратов: " + sumSquares);
     }
 }
