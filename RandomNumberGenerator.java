@@ -36,11 +36,16 @@ public class RandomNumberGenerator {
             System.out.println((i + 1) + ": " + numbers[i]);
         }
         
+        // Разрешен конфликт: добавлены обе функции
+        // Добавлено вычисление медианы
+        double median = numbers[numbers.length / 2];
+        System.out.println("\nМедиана: " + median);
+        
         // Добавлено вычисление суммы квадратов
         int sumSquares = 0;
         for (int num : numbers) {
             sumSquares += num * num;
         }
-        System.out.println("\nСумма квадратов: " + sumSquares);
+        System.out.println("Сумма квадратов: " + sumSquares);
     }
 }
