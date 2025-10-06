@@ -19,6 +19,15 @@ public class RandomNumberGenerator {
         double average = sum / 5.0;
         System.out.println("\nСреднее значение: " + average);
         
+        // Добавлено нахождение мин/макс в main
+        int min = numbers[0];
+        int max = numbers[0];
+        for (int num : numbers) {
+            if (num < min) min = num;
+            if (num > max) max = num;
+        }
+        System.out.println("Минимум: " + min + ", Максимум: " + max);
+        
         // Добавлена сортировка в ветке feature
         Arrays.sort(numbers);
         System.out.println("\nОтсортированные числа:");
