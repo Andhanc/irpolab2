@@ -12,7 +12,8 @@ public class RandomNumberGenerator {
         int sum = 0;
         for (int i = 0; i < 5; i++) {
             numbers[i] = random.nextInt(100) + 1;
-            System.out.println((i + 1) + ": " + numbers[i]);
+            // Разрешен конфликт: выбран комбинированный формат
+            System.out.println("Число #" + (i + 1) + " => " + numbers[i]);
             sum += numbers[i];
         }
         
@@ -35,5 +36,9 @@ public class RandomNumberGenerator {
         for (int i = 0; i < numbers.length; i++) {
             System.out.println((i + 1) + ": " + numbers[i]);
         }
+        
+        // Добавлено вычисление медианы
+        double median = numbers[numbers.length / 2];
+        System.out.println("\nМедиана: " + median);
     }
 }
