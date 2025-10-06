@@ -11,6 +11,11 @@ public class RandomNumberGenerator {
         int sum = 0;
         for (int i = 0; i < 5; i++) {
             numbers[i] = random.nextInt(100) + 1;
+            // Исправление бага: добавлена валидация
+            if (numbers[i] <= 0) {
+                System.out.println("Ошибка: получено неположительное число!");
+                return;
+            }
             System.out.println((i + 1) + ": " + numbers[i]);
             sum += numbers[i];
         }
