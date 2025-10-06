@@ -4,7 +4,8 @@ import java.util.Arrays;
 public class RandomNumberGenerator {
     public static void main(String[] args) {
         Random random = new Random();
-        System.out.println("Генератор случайных чисел");
+        System.out.println("=== Генератор случайных чисел ===");
+        System.out.println("Экспериментальная версия v2.0");
         System.out.println("5 случайных чисел от 1 до 100:");
         
         int[] numbers = new int[5];
